@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Mutual Non-Disclosure Agreement",
+    "description": "Standard terms for a mutual NDA allowing two parties to exchange confidential information for a stated purpose, covering permitted use, exceptions, term, and return/destruction of confidential information.",
+    "filename": "Mutual-NDA.md"
+  },
+  {
+    "name": "Mutual Non-Disclosure Agreement Cover Page",
+    "description": "Fillable cover page that incorporates the Mutual NDA Standard Terms by reference, capturing purpose, effective date, term, and governing law/jurisdiction.",
+    "filename": "Mutual-NDA-coverpage.md"
+  },
+  {
+    "name": "Cloud Service Agreement",
+    "description": "Standard terms for selling and buying cloud software/SaaS products, covering service access, support, privacy and security, payment, term and termination, warranties, liability, indemnification, and confidentiality.",
+    "filename": "CSA.md"
+  },
+  {
+    "name": "Design Partner Agreement",
+    "description": "Standard terms for granting an early-access design partner use of a product in exchange for feedback, covering product access, the feedback program, fees, IP ownership of feedback, and confidentiality.",
+    "filename": "Design-Partner-Agreement.md"
+  },
+  {
+    "name": "Service Level Agreement",
+    "description": "Standard terms for uptime and support response time commitments meant to accompany the Common Paper Cloud Service Agreement, including service credit calculation and remedies for missed targets.",
+    "filename": "SLA.md"
+  },
+  {
+    "name": "Professional Services Agreement",
+    "description": "Standard terms for providers performing professional services under one or more Statements of Work, covering deliverables, IP assignment, change orders, payment, warranties, liability, and insurance.",
+    "filename": "PSA.md"
+  },
+  {
+    "name": "Data Processing Agreement",
+    "description": "Standard terms governing a processor's handling of personal data on behalf of a controller, including subprocessor management, international data transfers (EEA SCCs/UK Addendum), security incident response, and audit rights.",
+    "filename": "DPA.md"
+  },
+  {
+    "name": "Software License Agreement",
+    "description": "Standard terms for licensing on-premises or client-side software, covering license grant, restrictions, updates, open source components, warranties, liability, and indemnification.",
+    "filename": "Software-License-Agreement.md"
+  },
+  {
+    "name": "Partnership Agreement",
+    "description": "Standard terms for a business partnership arrangement between two companies, covering mutual obligations, trademark/brand element licensing, payment, escalation procedures, and confidentiality.",
+    "filename": "Partnership-Agreement.md"
+  },
+  {
+    "name": "Pilot Agreement",
+    "description": "Standard terms for a short-term trial or evaluation of a product prior to a full commercial agreement, covering limited access rights, evaluation purposes, term, and disclaimer of warranties.",
+    "filename": "Pilot-Agreement.md"
+  },
+  {
+    "name": "Business Associate Agreement",
+    "description": "Standard HIPAA-compliant terms for a business associate handling protected health information (PHI) on behalf of a covered entity, covering permitted uses, safeguards, subcontractors, and breach notification.",
+    "filename": "BAA.md"
+  },
+  {
+    "name": "AI Addendum",
+    "description": "Standard terms supplementing a base agreement to govern the use of AI/ML services, covering input/output ownership, model training restrictions, and AI-specific disclaimers.",
+    "filename": "AI-Addendum.md"
+  }
+]
