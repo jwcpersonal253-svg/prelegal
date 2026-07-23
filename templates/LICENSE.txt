@@ -1,0 +1,5 @@
+All legal agreement templates in this directory are sourced from Common Paper (https://github.com/CommonPaper) and are used under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+License: https://creativecommons.org/licenses/by/4.0/
+
+These documents are provided by Common Paper as free-to-use, standardized legal agreement templates. Common Paper is the original author of these agreements; no affiliation with or endorsement by Common Paper is implied by their inclusion in this project.
